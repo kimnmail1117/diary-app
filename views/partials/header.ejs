@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>나의 일기장</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; background: #f6f3ee; color: #333; }
+    header { background: #5b7f6f; color: #fff; padding: 16px 24px; display: flex; justify-content: space-between; align-items: center; }
+    header a { color: #fff; text-decoration: none; }
+    header h1 { margin: 0; font-size: 22px; }
+    main { max-width: 760px; margin: 24px auto; padding: 0 16px; }
+    .btn { display: inline-block; padding: 8px 14px; border-radius: 6px; border: none; background: #5b7f6f; color: #fff; text-decoration: none; cursor: pointer; font-size: 14px; }
+    .btn.gray { background: #999; }
+    .btn.red { background: #c0504d; }
+    .card { background: #fff; border-radius: 10px; padding: 18px 20px; margin-bottom: 14px; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+    .card a.title { font-size: 18px; font-weight: bold; color: #333; text-decoration: none; }
+    .meta { color: #888; font-size: 13px; margin-top: 6px; }
+    .preview { margin-top: 8px; color: #555; white-space: pre-wrap; }
+    form label { display: block; margin: 14px 0 6px; font-weight: bold; }
+    input, textarea, select { width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 6px; font-size: 15px; font-family: inherit; }
+    textarea { min-height: 220px; resize: vertical; }
+    .actions { margin-top: 18px; display: flex; gap: 8px; }
+    .actions form { margin: 0; }
+    .content { white-space: pre-wrap; line-height: 1.7; margin-top: 16px; }
+    .empty { text-align: center; color: #888; padding: 40px 0; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1><a href="/">📔 나의 일기장</a></h1>
+    <a class="btn" href="/diaries/new" style="background:#fff;color:#5b7f6f;">+ 새 일기</a>
+  </header>
+  <main>

@@ -1,0 +1,18 @@
+<%- include('partials/header') %>
+
+<div class="card">
+  <h2 style="margin-top:0;"><%= diary.mood %> <%= diary.title %></h2>
+  <div class="meta"><%= new Date(diary.date).toLocaleDateString('ko-KR') %></div>
+  <div class="content"><%= diary.content %></div>
+
+  <div class="actions">
+    <a class="btn" href="/diaries/<%= diary._id %>/edit">수정</a>
+    <form action="/diaries/<%= diary._id %>?_method=DELETE" method="POST"
+          onsubmit="return confirm('정말 삭제할까요?');">
+      <button class="btn red" type="submit">삭제</button>
+    </form>
+    <a class="btn gray" href="/">목록</a>
+  </div>
+</div>
+
+<%- include('partials/footer') %>

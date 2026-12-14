@@ -1,0 +1,17 @@
+<%- include('partials/header') %>
+
+<h2>일기 목록 (<%= diaries.length %>개)</h2>
+
+<% if (diaries.length === 0) { %>
+  <p class="empty">아직 작성한 일기가 없어요. 오른쪽 위 <b>+ 새 일기</b>를 눌러보세요.</p>
+<% } %>
+
+<% diaries.forEach(function (d) { %>
+  <div class="card">
+    <a class="title" href="/diaries/<%= d._id %>"><%= d.mood %> <%= d.title %></a>
+    <div class="meta"><%= new Date(d.date).toLocaleDateString('ko-KR') %></div>
+    <div class="preview"><%= d.content.length > 80 ? d.content.slice(0, 80) + '…' : d.content %></div>
+  </div>
+<% }) %>
+
+<%- include('partials/footer') %>
